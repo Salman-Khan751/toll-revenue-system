@@ -1,0 +1,19 @@
+# Node
+node_modules/
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Flask
+instance/
+
+# Database
+*.db
+
+# OS
+.DS_Store
